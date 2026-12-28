@@ -1,6 +1,6 @@
 [tools]
 java = "corretto-21.0.13.1.2"
-just = "1.59.0"
+just = "1.60.0"
 
 [tasks.just]
 run = "just"
